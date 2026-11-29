@@ -16,6 +16,7 @@
 </p>
 
 
+ 
 ---
 
 **CodexA** is a lightweight developer intelligence engine designed to cooperate
